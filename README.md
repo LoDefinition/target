@@ -1,6 +1,6 @@
-# StartBooster Plugin
+# StartBooster Plugin (WIP)
 
-StartBooster is a Minecraft server plugin designed to enhance your server experience by providing custom features and commands. This plugin is easy to install and configure, making it ideal for both new and experienced server administrators.
+StartBooster is a Minecraft server plugin designed to boost server boot time performance by delaying plugins from loading until players have joined. This allows ansynchronous loading operations, allowing servers to load instantly while still protecting builds features by disabling plugins and breaking blocks until relevant plugins have loaded. This plugin is easy to install and configure, making it ideal for both new and experienced server administrators.
 
 ## Features
 - Custom block break and command listeners
