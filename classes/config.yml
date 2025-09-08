@@ -1,0 +1,45 @@
+# StartBooster Configuration
+# Prevents plugin loading by temporarily moving plugin files during server startup
+
+# Plugins that should load immediately during server startup (essential plugins)
+# These plugins will NOT be moved and will load normally
+whitelist-plugins:
+  - "LuckPerms"
+  - "WorldGuard" 
+  - "WorldEdit"
+  - "Vault"
+
+# Whether to wait for the first player to join before loading delayed plugins
+# If false, plugins will be loaded after 'load-delay' seconds regardless of players
+wait-for-player-join: true
+
+# Time in seconds to wait before starting plugin loading (after server ready or player join)
+load-delay: 5
+
+# Number of plugins to load in each batch (0 = load all at once)
+batch-size: 3
+
+# Time in seconds to wait between loading batches of plugins  
+batch-delay: 2
+
+# Enable debug logging for detailed plugin loading information
+debug: true
+
+# Message shown to players when commands are blocked during plugin loading
+blocked-message: "&bServer is loading plugins, please wait..."
+
+# Commands that should be allowed even during plugin loading
+# These are checked as command prefixes (e.g., "lp" matches "/lp user", "/lp group", etc.)
+allowed-commands:
+  - "lp"
+  - "luckperms"
+
+# Prevent block breaking/placing during plugin loading
+prevent-block-breaking: true
+
+# Message shown when block breaking is prevented during plugin loading
+block-break-message: "&cPlease wait while plugins are loading!"
+
+# Messages shown during the process
+loading-start-message: "&a[StartBooster] Loading delayed plugins..."
+loading-complete-message: "&a[StartBooster] All plugins loaded successfully!"

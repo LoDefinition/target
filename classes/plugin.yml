@@ -1,0 +1,22 @@
+name: StartBooster
+version: 1.0.0
+main: com.example.startbooster.StartBoosterPlugin
+api-version: '1.21'
+description: Controls plugin loading during server startup to speed up restarts
+author: StartBooster
+website: https://github.com/example/startbooster
+
+load: STARTUP
+loadbefore: [LuckPerms, WorldEdit, WorldGuard, Essentials, Vault]
+
+commands:
+  pluginloader:
+    description: Manage plugin loading
+    usage: /pluginloader <reload>
+    permission: pluginloader.admin
+    aliases: [pl, ploader]
+
+permissions:
+  pluginloader.admin:
+    description: Allows access to plugin loader admin commands
+    default: op

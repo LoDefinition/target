@@ -1,0 +1,6 @@
+com\example\startbooster\CommandBlockListener.class
+com\example\startbooster\PluginLoaderCommand.class
+com\example\startbooster\BlockBreakListener$1.class
+com\example\startbooster\BlockBreakListener.class
+com\example\startbooster\StartBoosterPlugin$1.class
+com\example\startbooster\StartBoosterPlugin.class
